@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hércules Premier Gym Sevilla</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #ffffff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    header img {
+      max-height: 120px;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h1, h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #0077cc;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #005fa3;
+    }
+    .tarifas {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .tarifa {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin: 10px;
+      flex: 1;
+      max-width: 280px;
+      text-align: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: auto;
+    }
+    input, textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Hércules Premier Gym Logo">
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#quienes">Quiénes somos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#tarifas">Tarifas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h1>Entrena como un héroe, alcanza tu mejor versión</h1>
+    <p style="text-align:center;">En Hércules Premier Gym te ofrecemos un espacio único en Sevilla para desarrollar tu fuerza, tu disciplina y tu confianza.</p>
+    <div style="text-align:center;">
+      <a href="#contacto" class="cta-button">Únete ahora</a>
+      <a href="#contacto" class="cta-button">Prueba tu primera clase gratis</a>
+    </div>
+  </section>
+
+  <section id="quienes">
+    <h2>Quiénes somos</h2>
+    <p>En <strong>Hércules Premier Gym</strong> creemos que entrenar es mucho más que levantar pesas: es un estilo de vida. Con instalaciones modernas y un ambiente cercano, nuestro objetivo es ayudarte a lograr tus metas de forma segura, eficaz y motivadora. Ya seas principiante o atleta avanzado, aquí encontrarás el lugar perfecto para superarte cada día.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li><strong>Zona de musculación completa</strong> → Máquinas y pesas de última generación para un entrenamiento libre y adaptado a todos los niveles.</li>
+      <li><strong>Entrenamiento personal</strong> → Planes individualizados con seguimiento de objetivos y rutinas personalizadas.</li>
+      <li><strong>Clases dirigidas</strong> → Sesiones dinámicas de alta intensidad, cardio, fuerza funcional y más.</li>
+      <li><strong>Asesoría nutricional</strong> → Consejos básicos para acompañar tu progreso dentro y fuera del gimnasio.</li>
+    </ul>
+  </section>
+
+  <section id="tarifas">
+    <h2>Tarifas</h2>
+    <div class="tarifas">
+      <div class="tarifa">
+        <h3>Plan Mensual</h3>
+        <p><strong>35 €/mes</strong></p>
+        <p>Acceso ilimitado a sala de musculación + clases dirigidas.</p>
+      </div>
+      <div class="tarifa">
+        <h3>Plan Trimestral</h3>
+        <p><strong>90 €</strong></p>
+        <p>Acceso ilimitado + seguimiento básico de progreso.</p>
+      </div>
+      <div class="tarifa">
+        <h3>Plan Anual</h3>
+        <p><strong>300 €</strong></p>
+        <p>Incluye acceso completo, descuentos en entrenamientos personales y regalo de camiseta oficial.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto y Reserva</h2>
+    <p style="text-align:center;">Visítanos en el corazón de Sevilla y da el primer paso hacia tu mejor versión.</p>
+    <form action="https://formspree.io/f/mjkarvvg" method="POST">
+      <input type="text" name="nombre" placeholder="Nombre" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="mensaje" rows="5" placeholder="Mensaje (ej. Quiero más info sobre tarifas)"></textarea>
+      <button type="submit" class="cta-button">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Hércules Premier Gym Sevilla. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
